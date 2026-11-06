@@ -1,3 +1,4 @@
+# GitHub MCP Write Access Test - 2026
 import os
 import logging
 import re
